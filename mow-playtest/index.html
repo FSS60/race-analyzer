@@ -1,1 +1,27 @@
-placeholder
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Modern Operational Warfare prototype</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header id="topbar">
+  <h1>MOW</h1>
+  <div id="status" aria-live="polite"></div>
+</header>
+<main id="layout">
+  <section id="map-wrap">
+    <div id="map" role="application" aria-label="Scenario map"></div>
+    <div id="map-problem" class="map-problem" role="alert" hidden></div>
+  </section>
+  <aside id="panel">
+    <nav id="tabs" role="tablist"></nav>
+    <div id="panel-body"></div>
+  </aside>
+</main>
+<div id="curtain" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
